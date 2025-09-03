@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix clone</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <style>
+            *{
+                scrollbar-width: none;
+            }
+        </style>
+</head>
+
+<body class="bg-dark">
+
+    <div class="text-bg-dark">
+        <img src="netflexBG.png" class="img-fluid" alt="...">
+        <nav class="navbar bg-dark-light position-absolute top-0 start-0 w-100">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="netflixlogo.png" alt="Bootstrap" width="200" height="50">
+                </a>
+                <div class="d-flex" role="search" style="gap: 10px;">
+                    <div class="dropdown">
+                        <button class="btn btn-dark dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            ¥ English
+                        </button>
+                        <ul class="dropdown-menu bg-body-tertiary">
+                            <li><a class="dropdown-item" href="#">Telugu</a></li>
+                               <li><a class="dropdown-item" href="#">Hindi</a></li>
+                         <li><a class="dropdown-item" href="#">Kanada</a></li>
+                        </ul>
+                    </div>
+                    <button type="button" class="btn btn-danger">Sign Out</button>
+                </div>
+            </div>
+        </nav>
+        <div class="container1 position-absolute top-50 start-50 translate-middle text-center">
+            <h1 class="text-white"><b>Unlimited movies, TV shows and more.</b></h1>
+            <h3><b>Starts at ₨149.Cancel at any time.</b></h3>
+            <button type="button" class="btn btn-danger m-3 p-2">
+                <h2>Finish Sign-Up ›</h2>
+            </button>
+        </div>
+        <div class="trend bg-dark-light m-3">
+            <h2 class="text-white text-start">Trending Now</h2>
+        </div>
+    </div>
+
+    <div class=" d-flex flex-row justify-content-start align-items-center  gap-3 overflow-scroll scrollbar"
+        style="padding-left: 20px;">
+        <div class="movie d-flex" style="width: 20rem;" style="margin-left: 20px;">
+            <div class="card" style="width: 18rem;">
+                <img height="370" width="286" src="m1.png" alt="">
+                <div class="index4 flot-left position-absolute top-0 start-0 ">
+                    <img height="100" width="100" src="1.png" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="movie d-flex" style="width: 20rem;">
+            <div class="card border-10" style="width: 18rem;">
+                <img height="370" width="290" src="m2.png" alt="">
+                <div class="index4 flot-left position-absolute top-0 start-0 ">
+                    <img height="100" width="100" src="1.png" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="movie d-flex" style="width: 20rem;">
+            <div class="card" style="width: 18rem;">
+                <img height="370" width="290" src="m3.png" alt="">
+                <div class="index4 flot-left position-absolute top-0 start-0 ">
+                    <img height="100" width="100" src="1.png" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="movie d-flex" style="width: 20rem;">
+            <div class="card" style="width: 18rem;">
+                <img height="370" width="290" src="m4.png" alt="">
+                <div class="index4 flot-left position-absolute top-0 start-0 ">
+                    <img height="100" width="100" src="1.png" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="movie d-flex" style="width: 20rem;">
+            <div class="card" style="width: 18rem;">
+                <img height="370" width="290" src="m5.png" alt="">
+                <div class="index4 flot-left position-absolute top-0 start-0 ">
+                    <img height="100" width="100" src="1.png" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="movie d-flex" style="width: 20rem;">
+            <div class="card" style="width: 18rem;">
+                <img height="370" width="290" src="m6.png" alt="">
+                <div class="index4 flot-left position-absolute top-0 start-0 ">
+                    <img height="100" width="100" src="1.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="trend bg-dark-light m-2">
+        <h2 class="text-white text-start">More reasons to join</h2>
+    </div>
+
+    <div class="d-flex flex-row justify-content-space-evenly ms-5">
+        <div class="card m-3 text-bg-secondary" style="width: 14rem;">
+            <div class="card-body">
+                <h4 class="card-title">Enjoy on your TV</h4>
+                <p class="card-text">Watch on smart TVs,
+                    PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+                <div class="d-flex justify-content-end">
+                    <img height="60" width="100" src="tv.png" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="card m-3 text-bg-secondary" style="width: 14rem;">
+            <div class="card-body">
+                <h4 class="card-title">Download your shows to watch offline</h4>
+                <p class="card-text">Save your favourites easily and always have something to watch.</p>
+                <div class="d-flex justify-content-end">
+                    <img height="50" width="50" src="download.png" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="card m-3 text-bg-secondary" style="width: 14rem;">
+            <div class="card-body">
+                <h4 class="card-title">Watch everywhere</h4>
+                <p class="card-text">Stream unlimited movies and TV shows on your phone, tablet, laptop and TV.</p>
+            </div>
+        </div>
+        <div class="card m-3 text-bg-secondary" style="width: 14rem;">
+            <div class="card-body">
+                <h4 class="card-title">Create profiles for kids</h4>
+                <p class="card-text">Send kids on adventures with their favourite characters in a space made just for
+                    them — free with your membership.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="trend bg-dark-light mx-2 my-3 p-3">
+        <h3 class="text-white text-start"><b>Frequently asked questions</b></h3>
+    </div>
+
+    <div class="container ">
+        <nav class="navbar bg-body-tertiary m-2">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <h1>What is Netflix ? </h1>
+                </a>
+            </div>
+        </nav>
+        <nav class="navbar bg-body-tertiary m-2">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <h1>How much does Netflix cost ?</h1>
+                </a>
+            </div>
+        </nav>
+        <nav class="navbar bg-body-tertiary m-2">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <h1>Where can I watch ?</h1>
+                </a>
+            </div>
+        </nav>
+        <nav class="navbar bg-body-tertiary m-2">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <h1>How do I cancel?</h1>
+                </a>
+            </div>
+        </nav>
+        <nav class="navbar bg-body-tertiary m-2">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <h1>What can I watch on Netflix ?</h1>
+                </a>
+            </div>
+        </nav>
+        <nav class="navbar bg-body-tertiary m-2">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <h1>Is Netflix good for kids ?</h1>
+                </a>
+            </div>
+        </nav>
+    </div>
+    <nav class="navbar bg-body-black text-white">
+        <div class="container-fluid">
+            <button type="button" class="btn btn-danger mx-5 m-2">
+                <h3>Fresh Sign-Up ></h3>
+            </button>
+        </div>
+    </nav>
+
+    <footer class="pt-4  border-top">
+        <div class="row">
+            <div class="col-12 col-md"> 
+                <div class="dropdown mb-3">
+                        <button class="btn btn-danger dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            ¥ English
+                        </button>
+                        <ul class="dropdown-menu bg-body-tertiary">
+                            <li><a class="dropdown-item" href="#">Telugu</a></li>
+                               <li><a class="dropdown-item" href="#">Hindi</a></li>
+                         <li><a class="dropdown-item" href="#">Kanada</a></li>
+                        </ul>
+                    </div>
+                 <small class="d-block mb-3 text-body-secondary">© 2017–2025</small> </div>
+            <div class="col-6 col-md">
+                <h5>Features</h5>
+                <ul class="list-unstyled text-small">
+                    <li class="mb-1"><a class="link-secondary text-decoration-none" href="#">Cool stuff</a></li>
+                    <li class="mb-1"><a class="link-secondary text-decoration-none" href="#">Random feature</a></li>
+                    <li class="mb-1"><a class="link-secondary text-decoration-none" href="#">Team feature</a></li>
+                    <li class="mb-1"><a class="link-secondary text-decoration-none" href="#">Stuff for developers</a>
+                    </li>
+                    <li class="mb-1"><a class="link-secondary text-decoration-none" href="#">Another one</a></li>
+                    <li class="mb-1"><a class="link-secondary text-decoration-none" href="#">Last time</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-md">
+                <h5>Resources</h5>
+                <ul class="list-unstyled text-small">
+                    <li class="mb-1"><a class="link-secondary text-decoration-none" href="#">Resource</a></li>
+                    <li class="mb-1"><a class="link-secondary text-decoration-none" href="#">Resource name</a></li>
+                    <li class="mb-1"><a class="link-secondary text-decoration-none" href="#">Another resource</a></li>
+                    <li class="mb-1"><a class="link-secondary text-decoration-none" href="#">Final resource</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-md">
+                <h5>About</h5>
+                <ul class="list-unstyled text-small">
+                    <li class="mb-1"><a class="link-secondary text-decoration-none" href="#">Team</a></li>
+                    <li class="mb-1"><a class="link-secondary text-decoration-none" href="#">Locations</a></li>
+                    <li class="mb-1"><a class="link-secondary text-decoration-none" href="#">Privacy</a></li>
+                    <li class="mb-1"><a class="link-secondary text-decoration-none" href="#">Terms</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
